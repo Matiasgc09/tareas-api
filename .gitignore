@@ -1,0 +1,12 @@
+(
+echo node_modules/
+echo dist/
+echo .env
+echo .env.*
+echo prisma/dev.db
+echo *.log
+echo .DS_Store
+echo .vscode/
+)> .gitignore
+
+/generated/prisma
